@@ -239,7 +239,7 @@
       <article class="glossary-card" id="lab-creer-outil"><span class="code-num">02</span><h3>Créer un outil éducatif en santé</h3><p>Générer et vérifier une fiche de prévention, puis préparer ses versions française et arabe.</p><a href="#creer-outil" class="code-more">Ouvrir le module →</a></article>
       <article class="glossary-card" id="lab-verification"><span class="code-num">03</span><h3>Vérification et sécurité</h3><p>Tester l'application, repérer les informations douteuses, éviter les données personnelles et vérifier l'affichage arabe RTL.</p><a href="#verification-securite" class="code-more">Ouvrir le module →</a></article>
     </div>
-    <div class="section-head"><div><h2 class="serif-title">3. Application web : IA Santé Lab</h2><p class="muted">Le cahier des charges fonctionnel est défini. La création du fichier HTML téléchargeable n'a toutefois pas abouti : la fonctionnalité Python utilisée pour produire des fichiers est temporairement indisponible. Elle pourrait redevenir disponible dans environ 2 heures, sans garantie.</p></div></div>
+    <div class="section-head"><div><h2 class="serif-title">3. Application web : IA Santé Lab</h2><p class="muted">Le cahier des charges fonctionnel de l’application pédagogique.</p></div></div>
     <section class="panel" style="margin-bottom:16px">
       <div class="panel-head"><h3>Fonctionnalités prévues</h3></div>
       <ul class="objectives-list"><li><strong>Tableau de bord pédagogique</strong> — Modules, progression des Utilisateurs et résultats aux quiz.</li><li><strong>Interface bilingue</strong> — Français et arabe, avec prise en charge du sens d'écriture RTL.</li><li><strong>Laboratoire de prompts</strong> — Créer, copier et télécharger des instructions pour des exercices de santé.</li><li><strong>Générateur de fiches éducatives</strong> — Supports de prévention bilingues, avec zones de vérification et de validation professionnelle.</li><li><strong>Projets et évaluations</strong> — Quiz corrigé, checklist de développement et sauvegarde locale de la progression.</li></ul>
@@ -248,7 +248,6 @@
     <section class="panel" style="margin-bottom:16px">
       <ol class="objectives-list"><li>Ouvrir l'application dans un navigateur.</li><li>Suivre le module de découverte de l'IA.</li><li>Réaliser une expérience avec le laboratoire de prompts.</li><li>Créer une fiche de prévention en français et en arabe.</li><li>Développer progressivement un projet web.</li><li>Passer le quiz et vérifier les acquis.</li></ol>
       <div class="callout"><strong>Important</strong><p>Le générateur pédagogique doit produire des supports à vérifier, et non des diagnostics ou des prescriptions. Une véritable génération de contenu par un modèle d'IA nécessitera une intégration spécifique ; elle n'est pas garantie par une interface HTML seule.</p></div>
-      <div class="warning-note">Le livrable restant à produire est le fichier laboratoire_interactif_IA_sante.html, autonome et utilisable localement. Aucun fichier téléchargeable n'a été créé lors de cette tentative.</div>
     </section></div>`;}
   function verifState(){let s;try{s=JSON.parse(localStorage.getItem("verifChecklist")||"[]")}catch(e){s=[]}const arr=Array.isArray(s)?s.slice(0,8):[];while(arr.length<8)arr.push(false);return arr;}
   function verificationPage(){header("Vérification et sécurité");
